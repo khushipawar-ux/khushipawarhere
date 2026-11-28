@@ -3,7 +3,7 @@ My Portfolio Site
 
 Personal portfolio of Khushi Pawar, an AI/ML Engineer and Python Developer based in Pune, India. It showcases five end-to-end AI/ML projects, internship experience, skills, and a downloadable resume.
 
-**Live site:** [https://khushipawarhere.vercel.app/l]
+**Live site:** [https://khushipawarhere.vercel.app]
 
 ![Portfolio screenshot](./public/image.png)
 
