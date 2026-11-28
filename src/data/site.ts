@@ -13,4 +13,13 @@ export const site: SiteData = {
     github: "https://github.com/khushipawar-ux",
     linkedin: "https://linkedin.com/in/khushipawar12",
   },
+  closingBanner: {
+    text: "Your model works in a notebook. I make it work in production.",
+    cta: "Get in touch",
+  },
+  meta: {
+    title: "Khushi Pawar | AI/ML Engineer & Python Developer",
+    description:
+      "AI/ML Engineer and Python Developer specializing in production GenAI systems, multilingual NLP, and ML model serving with FastAPI.",
+  },
 };
