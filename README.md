@@ -5,8 +5,7 @@ Personal portfolio of Khushi Pawar, an AI/ML Engineer and Python Developer based
 
 **Live site:** [https://your-site-url]
 
-![Portfolio screenshot](./public/screenshot.png)
-<!-- Add a screenshot of the home page at public/screenshot.png -->
+![Portfolio screenshot](./public/image.png)
 
 ## Features
 
