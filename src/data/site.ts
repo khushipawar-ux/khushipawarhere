@@ -4,7 +4,7 @@ export const site: SiteData = {
   name: "Khushi Pawar",
   email: "pawarkhushi.1204@gmail.com",
   location: "Pune, Maharashtra, India",
-  roles: ["AI/ML Engineer", "Python Backend Developer", "GenAI Builder"],
+  roles: ["AI/ML Engineer", "Python Backend Developer", "GenAI Builder", "Free-Lancer"],
   kicker: "while True: learn(); build(); ship()",
   subtext:
     "I build RAG pipelines, FastAPI backends, and ML models, and take them from experiment to production. Based in Pune, India.",
