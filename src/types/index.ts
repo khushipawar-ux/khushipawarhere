@@ -58,4 +58,12 @@ export type SiteData = {
     github: string;
     linkedin: string;
   };
+  closingBanner: {
+    text: string;
+    cta: string;
+  };
+  meta: {
+    title: string;
+    description: string;
+  };
 };
