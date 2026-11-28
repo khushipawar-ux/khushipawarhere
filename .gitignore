@@ -125,3 +125,6 @@ tmp/
 *.old
 *.orig
 *.rej
+
+*.tsbuildinfo
+next-env.d.ts
