@@ -14,11 +14,12 @@ export const education: EducationItem[] = [
     period: "Aug 2019 – Apr 2022",
     result: "First Class with Distinction",
     grade: "85.26%",
-  }, {
+  },
+  {
     degree: "High School",
     institution: "Dr. Kane Girls High School (MSBHSE)",
     period: "June 2018 – Mar 2019",
     result: "First Class with Distinction",
     grade: "90.20%",
-  },
+  }
 ];
